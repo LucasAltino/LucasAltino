@@ -1,13 +1,13 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10172a,100:6c63ff&height=170&section=header&text=LUCAS%20ALTINO&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=35" alt="Banner de Lucas Altino" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,100:7957F5&height=150&section=header&text=LUCAS%20ALTINO&fontSize=36&fontColor=ffffff&animation=twinkling&fontAlignY=35" alt="Lucas Altino profile banner" />
 
 <p>
-  <a href="#inicio">Início</a> ·
-  <a href="#sobre-mim">Sobre</a> ·
-  <a href="#tecnologias">Tecnologias</a> ·
-  <a href="#projetos-em-destaque">Projetos</a> ·
-  <a href="#contato">Contato</a>
+  <a href="#inicio">Home</a> &nbsp;·&nbsp;
+  <a href="#about">About</a> &nbsp;·&nbsp;
+  <a href="#skills">Skills</a> &nbsp;·&nbsp;
+  <a href="#projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#contact">Contact</a>
 </p>
 
 </div>
@@ -16,103 +16,114 @@
 
 <table>
   <tr>
-    <td width="62%" valign="middle">
-      <strong>ESTUDANTE DE DESENVOLVIMENTO DE SISTEMAS · SENAI</strong>
-      <h1>Olá, eu sou Lucas 👋</h1>
-      <h2>Aprendendo a criar soluções com código.</h2>
-      <p>Sou de São Paulo, Brasil, e estou desenvolvendo minhas habilidades em programação e desenvolvimento web.</p>
+    <td width="58%" valign="middle">
+      <strong> SYSTEMS DEVELOPMENT STUDENT · SENAI</strong>
+      <h1>Hi, I'm Lucas 👋</h1>
+      <h2>I'm learning to build for the web.</h2>
+      <p>I'm from São Paulo, Brazil, and I'm studying Systems Development at SENAI.</p>
       <p>
-        <a href="#projetos-em-destaque">▸ Explorar meus projetos</a>
+        <a href="#skills">Explore my skills&nbsp; ↗</a>
         &nbsp;&nbsp;
-        <a href="mailto:altinolucas76@gmail.com">✉ Falar comigo</a>
+        <a href="mailto:altinolucas76@gmail.com">Get in touch&nbsp; ↗</a>
       </p>
-    </td>
-    <td width="38%" align="center" valign="middle">
-      <img src="https://avatars.githubusercontent.com/u/124930759?v=4" width="180" alt="Foto de perfil de Lucas Altino" />
-      <pre><code>const lucas = {
-  foco: "Desenvolvimento de Sistemas",
-  estudando: ["HTML", "CSS", "Python", "PHP", "C++"],
-  local: "São Paulo, Brasil"
-};</code></pre>
-    </td>
-  </tr>
-</table>
-
----
-
-<a id="sobre-mim"></a>
-
-## Sobre mim
-
-Sou estudante de Desenvolvimento de Sistemas no **SENAI**. Gosto de aprender criando, explorar novas tecnologias e transformar ideias em projetos. Neste perfil compartilho meu percurso e o que venho construindo.
-
-<table>
-  <tr>
-    <td align="center"><strong>📍 Localização</strong><br />São Paulo, Brasil</td>
-    <td align="center"><strong>🎓 Formação</strong><br />Desenvolvimento de Sistemas · SENAI</td>
-    <td align="center"><strong>💻 Foco atual</strong><br />Programação e desenvolvimento web</td>
-  </tr>
-</table>
-
-<a id="tecnologias"></a>
-
-## Tecnologias e ferramentas
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>ESTUDANDO</strong><br /><br />
+      <br />
+      <strong>WHAT I'M LEARNING</strong><br /><br />
       <img alt="HTML5" src="https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26" />
       <img alt="CSS3" src="https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=1572B6" />
       <img alt="Python" src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB" />
       <img alt="PHP" src="https://img.shields.io/badge/PHP-111827?style=for-the-badge&logo=php&logoColor=777BB4" />
       <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-111827?style=for-the-badge&logo=cplusplus&logoColor=00599C" />
     </td>
-    <td width="50%" valign="top">
-      <strong>FERRAMENTAS</strong><br /><br />
-      <img alt="Visual Studio Code" src="https://img.shields.io/badge/VS%20Code-111827?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
-      <img alt="GitHub" src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" />
-      <img alt="Windows" src="https://img.shields.io/badge/Windows-111827?style=for-the-badge&logo=windows&logoColor=0078D4" />
-      <img alt="Figma" src="https://img.shields.io/badge/Figma-111827?style=for-the-badge&logo=figma&logoColor=F24E1E" />
+    <td width="42%" align="center" valign="middle">
+      <img width="100%" src="https://raw.githubusercontent.com/LucasAltino/LucasAltino/main/assets/profile-illustration.svg" alt="Abstract purple illustration with a floating code card" />
     </td>
   </tr>
 </table>
 
-<a id="projetos-em-destaque"></a>
+---
 
-## Projetos em destaque
+<a id="about"></a>
 
-<p align="center">
-  <a href="https://github.com/LucasAltino/siteBurguer">
-    <img width="32%" src="https://github-readme-stats.vercel.app/api/pin/?username=LucasAltino&repo=siteBurguer&theme=github_dark&hide_border=true&title_color=8b82ff" alt="Repositório siteBurguer" />
-  </a>
-  <a href="https://github.com/LucasAltino/DoorGuess">
-    <img width="32%" src="https://github-readme-stats.vercel.app/api/pin/?username=LucasAltino&repo=DoorGuess&theme=github_dark&hide_border=true&title_color=8b82ff" alt="Repositório DoorGuess" />
-  </a>
-  <a href="https://github.com/LucasAltino/ReactApp">
-    <img width="32%" src="https://github-readme-stats.vercel.app/api/pin/?username=LucasAltino&repo=ReactApp&theme=github_dark&hide_border=true&title_color=8b82ff" alt="Repositório ReactApp" />
-  </a>
-</p>
+## About me
 
-## Atividade no GitHub
+<table>
+  <tr>
+    <td width="45%" valign="middle">
+      <strong>ABOUT ME</strong>
+      <h2>Curious about technology and how things are built.</h2>
+      <p>I'm a Systems Development student at SENAI in São Paulo, Brazil. This profile is where I share what I'm learning and the projects I create along the way.</p>
+      <a href="https://www.linkedin.com/in/lucas-altino-da-rocha-silva-254554199/">Connect with me&nbsp; ↗</a>
+    </td>
+    <td width="55%" valign="middle">
+      <table>
+        <tr>
+          <td align="center"><strong>📍</strong><br />São Paulo, Brazil</td>
+          <td align="center"><strong>🎓</strong><br />Systems Development<br />SENAI</td>
+        </tr>
+        <tr>
+          <td align="center"><strong>⌨️</strong><br />Learning by building</td>
+          <td align="center"><strong>🌐</strong><br />Programming &amp;<br />web development</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LucasAltino&show_icons=true&hide_border=true&title_color=8b82ff&icon_color=8b82ff&text_color=c9d1d9&bg_color=0d1117" alt="Estatísticas públicas do GitHub de Lucas Altino" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasAltino&layout=compact&hide_border=true&title_color=8b82ff&text_color=c9d1d9&bg_color=0d1117" alt="Linguagens mais usadas publicamente por Lucas Altino no GitHub" />
-</p>
-
-<a id="contato"></a>
-
-## Vamos conversar?
-
-Estou aberto a trocar ideias sobre tecnologia, programação e projetos.
-
-<p align="center">
-  <a href="mailto:altinolucas76@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
-  <a href="https://www.instagram.com/luc_altino/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" /></a>
-  <a href="https://www.linkedin.com/in/lucas-altino-da-rocha-silva-254554199/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
-</p>
+<a id="skills"></a>
 
 <div align="center">
-  <sub>Obrigado por visitar meu perfil! 🚀</sub>
+
+## Skills &amp; tools
+
+**Currently learning**
+
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26" />
+<img alt="CSS3" src="https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=1572B6" />
+<img alt="Python" src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=3776AB" />
+<img alt="PHP" src="https://img.shields.io/badge/PHP-111827?style=for-the-badge&logo=php&logoColor=777BB4" />
+<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-111827?style=for-the-badge&logo=cplusplus&logoColor=00599C" />
+
+**Tools I use**
+
+<img alt="Visual Studio Code" src="https://img.shields.io/badge/VS%20Code-111827?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+<img alt="Windows" src="https://img.shields.io/badge/Windows-111827?style=for-the-badge&logo=windows&logoColor=0078D4" />
+<img alt="Figma" src="https://img.shields.io/badge/Figma-111827?style=for-the-badge&logo=figma&logoColor=F24E1E" />
+
+</div>
+
+<a id="projects"></a>
+
+## Featured projects
+
+<div align="center">
+
+*I'm preparing this section to showcase selected projects soon.*
+
+</div>
+
+## GitHub activity
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=LucasAltino&show_icons=true&hide_border=true&title_color=8b82ff&icon_color=8b82ff&text_color=c9d1d9&bg_color=0d1117" alt="Lucas Altino's public GitHub activity" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasAltino&layout=compact&hide_border=true&title_color=8b82ff&text_color=c9d1d9&bg_color=0d1117" alt="Languages in Lucas Altino's public repositories" />
+
+</div>
+
+<a id="contact"></a>
+
+## Let's connect
+
+I'm open to connecting with recruiters and people interested in technology and development.
+
+<div align="center">
+
+<a href="mailto:altinolucas76@gmail.com"><img alt="Email Lucas" src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
+<a href="https://www.linkedin.com/in/lucas-altino-da-rocha-silva-254554199/"><img alt="LinkedIn profile" src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+<a href="https://www.instagram.com/luc_altino/"><img alt="Instagram profile" src="https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" /></a>
+
+<br /><br />
+<sub>Thanks for stopping by! 🚀</sub>
+
 </div>
